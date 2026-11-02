@@ -6,4 +6,5 @@ Everyone on Scratch is encouraged to share things that excite them and are impor
 Create a project also include that.
 Making sure everyone is safe and not make scary games.
 If you are 13 or older, you should keep eye of the children.
+For more information, Visit: https://scratch.mit.edu/community_guidelines
 
